@@ -1,1 +1,47 @@
+name: Update RedeiTV M3U Playlist
 
+on:
+  schedule:
+    # A cada 6 horas (UTC)
+    - cron: "0 */6 * * *"
+  workflow_dispatch:  # permite rodar manualmente
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate playlist
+        run: python src/generate_playlist.py
+
+      - name: Quick stream health check (sample)
+        run: python tests/test_streams.py --limit 25 --sample --timeout 10 --workers 6
+        continue-on-error: true   # não quebra o workflow se alguns streams falharem
+
+      - name: Commit & push playlist
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add playlist.m3u data/state.json
+          if git diff --staged --quiet; then
+            echo "Nenhuma alteração na playlist."
+          else
+            git commit -m "chore: update playlist $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
