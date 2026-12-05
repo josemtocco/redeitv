@@ -8,7 +8,7 @@
       "category": "São Paulo",
       "slug": "tv-agora-litoral-norte",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1335": {
@@ -19,7 +19,7 @@
       "category": "Mato Grosso",
       "slug": "canal-agroplus",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1334": {
@@ -30,7 +30,7 @@
       "category": "Santa Catarina",
       "slug": "tvbe-joinville",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1333": {
@@ -41,7 +41,7 @@
       "category": "Santa Catarina",
       "slug": "tvbe-itajai",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1329": {
@@ -51,7 +51,7 @@
       "logoUrl": "https://s3minio.webativa.com.br/redeitv/logos/aYWqium2VWHIJ0heRMEphJSHN9YsMsfm.jpeg",
       "category": "Amazonas",
       "slug": "boas-novas",
-      "fail_count": 1,
+      "fail_count": 2,
       "last_seen": "2026-12-05T04:57:10.371305+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
@@ -63,7 +63,7 @@
       "category": "São Paulo",
       "slug": "comedy-central",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1326": {
@@ -74,7 +74,7 @@
       "category": "Rio Grande do Norte",
       "slug": "tv-acervo",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1325": {
@@ -85,7 +85,7 @@
       "category": "Rio Grande do Sul",
       "slug": "coletiva-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1324": {
@@ -96,7 +96,7 @@
       "category": "Rio Grande do Sul",
       "slug": "crn-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1323": {
@@ -107,7 +107,7 @@
       "category": "Paraíba",
       "slug": "rbsat-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1320": {
@@ -118,7 +118,7 @@
       "category": "São Paulo",
       "slug": "brks-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1319": {
@@ -129,7 +129,7 @@
       "category": "São Paulo",
       "slug": "brkstv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1318": {
@@ -140,7 +140,7 @@
       "category": "Rio Grande do Sul",
       "slug": "xtreme-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1317": {
@@ -151,7 +151,7 @@
       "category": "Ceará",
       "slug": "tv-possi-16",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1316": {
@@ -162,7 +162,7 @@
       "category": "Ceará",
       "slug": "tv-antena-centro",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1314": {
@@ -173,7 +173,7 @@
       "category": "São Paulo",
       "slug": "vicapro-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1311": {
@@ -184,7 +184,7 @@
       "category": "São Paulo",
       "slug": "sbc",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1309": {
@@ -195,7 +195,7 @@
       "category": "Rio Grande do Sul",
       "slug": "scc-tv-tvrd",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1308": {
@@ -206,7 +206,7 @@
       "category": "São Paulo",
       "slug": "mi-tv-ministerio-infantil-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1302": {
@@ -217,7 +217,7 @@
       "category": "São Paulo",
       "slug": "tv-mix-play",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1298": {
@@ -228,7 +228,7 @@
       "category": "Rio Grande do Sul",
       "slug": "rede-excelsior-cachoeirinha",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1297": {
@@ -239,7 +239,7 @@
       "category": "Mato Grosso",
       "slug": "tv-nova-mt-aqui-voce-encontra-conteudo-variado-para-se-informar-entreter-e-inspirar",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1295": {
@@ -250,7 +250,7 @@
       "category": "Minas Gerais",
       "slug": "nickelodeon",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1288": {
@@ -261,7 +261,7 @@
       "category": "São Paulo",
       "slug": "agitomax-channel",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1287": {
@@ -272,7 +272,7 @@
       "category": "Rondônia",
       "slug": "canaa-news-tv-a-voz-do-vale-de-jamari",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1283": {
@@ -283,7 +283,7 @@
       "category": "Paraíba",
       "slug": "araruna-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1281": {
@@ -294,7 +294,7 @@
       "category": "São Paulo",
       "slug": "ribeirao-web-news",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1280": {
@@ -305,7 +305,7 @@
       "category": "Ceará",
       "slug": "tv-galinha-choca",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1278": {
@@ -316,7 +316,7 @@
       "category": "São Paulo",
       "slug": "tubacast-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1277": {
@@ -327,7 +327,7 @@
       "category": "São Paulo",
       "slug": "rbti-movies",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1276": {
@@ -338,7 +338,7 @@
       "category": "São Paulo",
       "slug": "rbti-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1274": {
@@ -349,7 +349,7 @@
       "category": "Rio Grande do Sul",
       "slug": "tv-com-sao-francisco-de-paula",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1264": {
@@ -359,7 +359,7 @@
       "logoUrl": "https://s3minio.webativa.com.br/redeitv/logos/I4HFqj5d9yTsIvcfL9Y9erOyluiMJcHV.png",
       "category": "Ceará",
       "slug": "tv-metropole-fortaleza-16",
-      "fail_count": 4,
+      "fail_count": 5,
       "last_seen": "2026-12-03T14:00:55.343167+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
@@ -371,7 +371,7 @@
       "category": "Mato Grosso",
       "slug": "tv-brasil-sinop",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1261": {
@@ -382,7 +382,7 @@
       "category": "Maranhão",
       "slug": "rede-metropolitana",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1242": {
@@ -393,7 +393,7 @@
       "category": "Pernambuco",
       "slug": "tv-nova",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1241": {
@@ -404,7 +404,7 @@
       "category": "Santa Catarina",
       "slug": "tv-da-cidade-joinville-sc",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1234": {
@@ -415,7 +415,7 @@
       "category": "Rio Grande do Sul",
       "slug": "cw-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1225": {
@@ -426,7 +426,7 @@
       "category": "São Paulo",
       "slug": "sbt-news",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1224": {
@@ -437,7 +437,7 @@
       "category": "Rio Grande do Sul",
       "slug": "os-detetives",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1223": {
@@ -448,7 +448,7 @@
       "category": "Rio Grande do Sul",
       "slug": "comedy-club",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1214": {
@@ -459,7 +459,7 @@
       "category": "Sergipe",
       "slug": "ja-viu-tv-sergipe",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1212": {
@@ -470,7 +470,7 @@
       "category": "Maranhão",
       "slug": "redevida-caxias-201",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1207": {
@@ -481,7 +481,7 @@
       "category": "Amazonas",
       "slug": "tv-itapetinga-amazonia",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1190": {
@@ -492,7 +492,7 @@
       "category": "São Paulo",
       "slug": "vrt-channel",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1188": {
@@ -503,7 +503,7 @@
       "category": "Rio de Janeiro",
       "slug": "maisum-rio-de-janeiro",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1183": {
@@ -514,7 +514,7 @@
       "category": "Rio Grande do Sul",
       "slug": "nick-online",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1181": {
@@ -525,7 +525,7 @@
       "category": "Rio Grande do Sul",
       "slug": "tv-car-multimarcas",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1180": {
@@ -536,7 +536,7 @@
       "category": "Ceará",
       "slug": "tv-metropole-cariri",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1179": {
@@ -547,7 +547,7 @@
       "category": "Rio de Janeiro",
       "slug": "tv-goitaca-oficial",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1175": {
@@ -558,7 +558,7 @@
       "category": "Rio Grande do Sul",
       "slug": "tv-casa-do-pai",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1174": {
@@ -569,7 +569,7 @@
       "category": "Pernambuco",
       "slug": "tv-liberdade-betel",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1173": {
@@ -580,7 +580,7 @@
       "category": "São Paulo",
       "slug": "tv-ponto-de-encontro",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1164": {
@@ -591,7 +591,7 @@
       "category": "São Paulo",
       "slug": "tv-a-critica",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1155": {
@@ -602,7 +602,7 @@
       "category": "Ceará",
       "slug": "tv-latinasat-ceara",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1152": {
@@ -613,7 +613,7 @@
       "category": "São Paulo",
       "slug": "ntoons-brasil",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1149": {
@@ -624,7 +624,7 @@
       "category": "São Paulo",
       "slug": "tv-latinasat",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1144": {
@@ -635,7 +635,7 @@
       "category": "São Paulo",
       "slug": "nbx-tv-kids",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1143": {
@@ -646,7 +646,7 @@
       "category": "São Paulo",
       "slug": "nbx-tv-pipoca",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1142": {
@@ -657,7 +657,7 @@
       "category": "São Paulo",
       "slug": "tv-ave-maria",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1141": {
@@ -668,7 +668,7 @@
       "category": "Rio de Janeiro",
       "slug": "br-global-station",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1139": {
@@ -679,7 +679,7 @@
       "category": "Espírito Santo",
       "slug": "ja-viu-tv-play",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1135": {
@@ -690,7 +690,7 @@
       "category": "Alagoas",
       "slug": "ja-viu-nordeste-alagoas",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1134": {
@@ -701,7 +701,7 @@
       "category": "São Paulo",
       "slug": "tv-interiorpaulista",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1125": {
@@ -712,7 +712,7 @@
       "category": "São Paulo",
       "slug": "tv-kidmais",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1124": {
@@ -723,7 +723,7 @@
       "category": "São Paulo",
       "slug": "tv-atitudenew",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1122": {
@@ -734,7 +734,7 @@
       "category": "São Paulo",
       "slug": "qtal-channel",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1117": {
@@ -745,7 +745,7 @@
       "category": "São Paulo",
       "slug": "tv-judaica",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1116": {
@@ -756,7 +756,7 @@
       "category": "São Paulo",
       "slug": "tvcjau",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1115": {
@@ -767,7 +767,7 @@
       "category": "São Paulo",
       "slug": "tvitape-itapetininga",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1114": {
@@ -778,7 +778,7 @@
       "category": "São Paulo",
       "slug": "tv-interior-paulista",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1113": {
@@ -789,7 +789,7 @@
       "category": "São Paulo",
       "slug": "tv-rio-preto",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1112": {
@@ -800,7 +800,7 @@
       "category": "São Paulo",
       "slug": "rede-brasil-de-televisao",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1110": {
@@ -811,7 +811,7 @@
       "category": "São Paulo",
       "slug": "tv-montanha",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1109": {
@@ -822,7 +822,7 @@
       "category": "São Paulo",
       "slug": "miami-vice-e-convidados",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1107": {
@@ -833,7 +833,7 @@
       "category": "São Paulo",
       "slug": "cine-catastrofe",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1106": {
@@ -844,7 +844,7 @@
       "category": "São Paulo",
       "slug": "nbx-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1103": {
@@ -855,7 +855,7 @@
       "category": "Piauí",
       "slug": "ja-viu-tv-piaui",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1100": {
@@ -866,7 +866,7 @@
       "category": "Ceará",
       "slug": "tv-alagoinha-ce",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1091": {
@@ -877,7 +877,7 @@
       "category": "Ceará",
       "slug": "tv-brasil-news",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1087": {
@@ -888,7 +888,7 @@
       "category": "Minas Gerais",
       "slug": "radio-forro-mix",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1066": {
@@ -899,7 +899,7 @@
       "category": "São Paulo",
       "slug": "canal-ricos",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1065": {
@@ -910,7 +910,7 @@
       "category": "Ceará",
       "slug": "cbtv-play",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1063": {
@@ -921,7 +921,7 @@
       "category": "São Paulo",
       "slug": "vox-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1062": {
@@ -932,7 +932,7 @@
       "category": "Minas Gerais",
       "slug": "lider-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1060": {
@@ -943,7 +943,7 @@
       "category": "Bahia",
       "slug": "tv-reconcavo",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1057": {
@@ -954,7 +954,7 @@
       "category": "Nacional",
       "slug": "tv-tudo",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1056": {
@@ -965,7 +965,7 @@
       "category": "Bahia",
       "slug": "tv-nbn",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1055": {
@@ -976,7 +976,7 @@
       "category": "Internacional",
       "slug": "tv-mana-brasil",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1054": {
@@ -987,7 +987,7 @@
       "category": "Nacional",
       "slug": "rede-vivax-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1053": {
@@ -998,7 +998,7 @@
       "category": "Internacional",
       "slug": "kuriakos-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1050": {
@@ -1009,7 +1009,7 @@
       "category": "Rio de Janeiro",
       "slug": "tv-petropolis",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1049": {
@@ -1020,7 +1020,7 @@
       "category": "São Paulo",
       "slug": "tv-tvr",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1047": {
@@ -1031,7 +1031,7 @@
       "category": "Sergipe",
       "slug": "w-1-webtv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1046": {
@@ -1042,7 +1042,7 @@
       "category": "São Paulo",
       "slug": "chroma-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1045": {
@@ -1053,7 +1053,7 @@
       "category": "São Paulo",
       "slug": "rede-utv-brasil",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1042": {
@@ -1064,7 +1064,7 @@
       "category": "Paraíba",
       "slug": "extremo-oriental-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1040": {
@@ -1075,7 +1075,7 @@
       "category": "Rio Grande do Norte",
       "slug": "tv-feliz",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1039": {
@@ -1086,7 +1086,7 @@
       "category": "Mato Grosso",
       "slug": "tv-marcheti",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1038": {
@@ -1097,7 +1097,7 @@
       "category": "Kids",
       "slug": "geekdot",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1035": {
@@ -1108,7 +1108,7 @@
       "category": "Mato Grosso",
       "slug": "tv-cidade-verde-cuiaba",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1034": {
@@ -1119,7 +1119,7 @@
       "category": "São Paulo",
       "slug": "caravana-play",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1033": {
@@ -1130,7 +1130,7 @@
       "category": "Minas Gerais",
       "slug": "nova-rio-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1032": {
@@ -1140,7 +1140,7 @@
       "logoUrl": "https://redeitv.online/roku/imgcanais/cana-rede-tv.png?alt=media&token=cc279d94-72ac-4523-8227-1d9b96a9df58",
       "category": "Nacional",
       "slug": "rede-tv-1",
-      "fail_count": 1,
+      "fail_count": 2,
       "last_seen": "2026-12-05T04:57:10.371305+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
@@ -1152,7 +1152,7 @@
       "category": "São Paulo",
       "slug": "tv-universal",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1030": {
@@ -1163,7 +1163,7 @@
       "category": "Ceará",
       "slug": "tv-metropole",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1028": {
@@ -1174,7 +1174,7 @@
       "category": "Goiás",
       "slug": "mais-um",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1027": {
@@ -1185,7 +1185,7 @@
       "category": "São Paulo",
       "slug": "topmixtv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1025": {
@@ -1196,7 +1196,7 @@
       "category": "São Paulo",
       "slug": "rede-qdm-de-televisao",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1024": {
@@ -1207,7 +1207,7 @@
       "category": "São Paulo",
       "slug": "tv-apostolos",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1023": {
@@ -1218,7 +1218,7 @@
       "category": "Paraná",
       "slug": "tv-a-folha",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1022": {
@@ -1229,7 +1229,7 @@
       "category": "São Paulo",
       "slug": "tv-santa",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1021": {
@@ -1240,7 +1240,7 @@
       "category": "São Paulo",
       "slug": "tv-encanto-gospel",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1020": {
@@ -1251,7 +1251,7 @@
       "category": "São Paulo",
       "slug": "folha-do-campo",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1019": {
@@ -1262,7 +1262,7 @@
       "category": "Pernambuco",
       "slug": "tv-pbc-18",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1018": {
@@ -1273,7 +1273,7 @@
       "category": "São Paulo",
       "slug": "rede-sptv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1017": {
@@ -1284,7 +1284,7 @@
       "category": "Minas Gerais",
       "slug": "rede-wtjminas",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1016": {
@@ -1295,7 +1295,7 @@
       "category": "Paraná",
       "slug": "tv-brasil-hits",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1015": {
@@ -1306,7 +1306,7 @@
       "category": "Santa Catarina",
       "slug": "unisul-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1014": {
@@ -1317,7 +1317,7 @@
       "category": "Santa Catarina",
       "slug": "tv-brusque",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1013": {
@@ -1328,7 +1328,7 @@
       "category": "Santa Catarina",
       "slug": "oriundi-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1012": {
@@ -1339,7 +1339,7 @@
       "category": "Rondônia",
       "slug": "si-ctv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1011": {
@@ -1350,7 +1350,7 @@
       "category": "Rondônia",
       "slug": "tv-rio-madeira",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1010": {
@@ -1361,7 +1361,7 @@
       "category": "Santa Catarina",
       "slug": "tv-galega",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1008": {
@@ -1372,7 +1372,7 @@
       "category": "Pernambuco",
       "slug": "tv-caruaru",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1006": {
@@ -1382,7 +1382,7 @@
       "logoUrl": "https://i.ibb.co/bvXJKPr/020.jpg",
       "category": "Paraíba",
       "slug": "tv-arapuan",
-      "fail_count": 1,
+      "fail_count": 2,
       "last_seen": "2026-12-05T04:57:10.371305+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
@@ -1394,7 +1394,7 @@
       "category": "Paraíba",
       "slug": "tv-diario-do-sertao",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1004": {
@@ -1405,7 +1405,7 @@
       "category": "Paraíba",
       "slug": "mjr-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1003": {
@@ -1416,7 +1416,7 @@
       "category": "Pará",
       "slug": "tv-marajoara",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1001": {
@@ -1426,7 +1426,7 @@
       "logoUrl": "https://i.ibb.co/QX2s7DC/016.jpg",
       "category": "Minas Gerais",
       "slug": "tv-candides",
-      "fail_count": 1,
+      "fail_count": 2,
       "last_seen": "2026-12-05T04:57:10.371305+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
@@ -1438,7 +1438,7 @@
       "category": "Mato Grosso do Sul",
       "slug": "via-morena",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "998": {
@@ -1449,7 +1449,7 @@
       "category": "Goiás",
       "slug": "fonte-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "995": {
@@ -1460,7 +1460,7 @@
       "category": "Ceará",
       "slug": "tv-aracati-hd",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "994": {
@@ -1471,7 +1471,7 @@
       "category": "Ceará",
       "slug": "tv-padre-cicero",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "993": {
@@ -1482,7 +1482,7 @@
       "category": "Distrito Federal",
       "slug": "tv-cidade",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "991": {
@@ -1493,7 +1493,7 @@
       "category": "Bahia",
       "slug": "tv-feira-de-santana-ao-vivo",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "990": {
@@ -1504,7 +1504,7 @@
       "category": "Ceará",
       "slug": "tv-alagoinha",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "989": {
@@ -1515,7 +1515,7 @@
       "category": "Amazonas",
       "slug": "tv-adorador-gospel",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "988": {
@@ -1526,7 +1526,7 @@
       "category": "Bahia",
       "slug": "tv-jsid",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "986": {
@@ -1537,7 +1537,7 @@
       "category": "Alagoas",
       "slug": "maceio",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "985": {
@@ -1548,7 +1548,7 @@
       "category": "Alagoas",
       "slug": "web-tv-juventude",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "984": {
@@ -1559,7 +1559,7 @@
       "category": "São Paulo",
       "slug": "rede-gospel",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "983": {
@@ -1570,7 +1570,7 @@
       "category": "São Paulo",
       "slug": "d-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "982": {
@@ -1581,7 +1581,7 @@
       "category": "São Paulo",
       "slug": "tv-aparecida",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "981": {
@@ -1592,7 +1592,7 @@
       "category": "Kids",
       "slug": "the-jetsons",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "979": {
@@ -1602,7 +1602,7 @@
       "logoUrl": "https://redeitv.online/roku/imgcanais/cana-rede-tv.png?alt=media&token=cc279d94-72ac-4523-8227-1d9b96a9df58",
       "category": "Nacional",
       "slug": "rede-tv",
-      "fail_count": 1,
+      "fail_count": 2,
       "last_seen": "2026-12-05T04:57:10.371305+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
@@ -1614,7 +1614,7 @@
       "category": "Nacional",
       "slug": "tv-cultura",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "977": {
@@ -1625,7 +1625,7 @@
       "category": "Rio Grande do Sul",
       "slug": "ag-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "976": {
@@ -1636,7 +1636,7 @@
       "category": "São Paulo",
       "slug": "auge-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "974": {
@@ -1647,7 +1647,7 @@
       "category": "Paraná",
       "slug": "tv-parana-turismo",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "973": {
@@ -1658,7 +1658,7 @@
       "category": "São Paulo",
       "slug": "play-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "968": {
@@ -1669,7 +1669,7 @@
       "category": "Amazonas",
       "slug": "amazon-sat",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "962": {
@@ -1680,7 +1680,7 @@
       "category": "Pará",
       "slug": "sbt-para",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "961": {
@@ -1691,7 +1691,7 @@
       "category": "São Paulo",
       "slug": "unife-cristao",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "960": {
@@ -1702,7 +1702,7 @@
       "category": "São Paulo",
       "slug": "petlovers-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "958": {
@@ -1713,7 +1713,7 @@
       "category": "São Paulo",
       "slug": "tv-hortolandia",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "957": {
@@ -1724,7 +1724,7 @@
       "category": "São Paulo",
       "slug": "tv-alpha",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "956": {
@@ -1735,7 +1735,7 @@
       "category": "Rio Grande do Sul",
       "slug": "summit-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "955": {
@@ -1746,7 +1746,7 @@
       "category": "São Paulo",
       "slug": "tvan",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "954": {
@@ -1757,7 +1757,7 @@
       "category": "Rio de Janeiro",
       "slug": "tv-itaipuacu",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "952": {
@@ -1768,7 +1768,7 @@
       "category": "Rio Grande do Norte",
       "slug": "tv-avivando-nacoes",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "950": {
@@ -1779,7 +1779,7 @@
       "category": "São Paulo",
       "slug": "tv-sonata",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "949": {
@@ -1790,7 +1790,7 @@
       "category": "São Paulo",
       "slug": "rittv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "944": {
@@ -1801,7 +1801,7 @@
       "category": "Nacional",
       "slug": "tv-do-carro",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "942": {
@@ -1812,7 +1812,7 @@
       "category": "Minas Gerais",
       "slug": "seven-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "940": {
@@ -1823,7 +1823,7 @@
       "category": "São Paulo",
       "slug": "nossa-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "939": {
@@ -1834,7 +1834,7 @@
       "category": "São Paulo",
       "slug": "tv-mais-marilia",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "936": {
@@ -1845,7 +1845,7 @@
       "category": "Rio de Janeiro",
       "slug": "tv-metropolitana-rio",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "935": {
@@ -1856,7 +1856,7 @@
       "category": "Minas Gerais",
       "slug": "7-tvs",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "933": {
@@ -1867,7 +1867,7 @@
       "category": "Minas Gerais",
       "slug": "tvportalweb",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "931": {
@@ -1878,7 +1878,7 @@
       "category": "Rio de Janeiro",
       "slug": "otaku-sign-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "930": {
@@ -1889,7 +1889,7 @@
       "category": "Rio de Janeiro",
       "slug": "tv-adorando-jesus",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "929": {
@@ -1900,7 +1900,7 @@
       "category": "Paraná",
       "slug": "webtv-familia-de-jesus",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "927": {
@@ -1911,7 +1911,7 @@
       "category": "Tocantins",
       "slug": "jovem-total-tv-digital",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "925": {
@@ -1922,7 +1922,7 @@
       "category": "Santa Catarina",
       "slug": "reisen-clube-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "922": {
@@ -1933,7 +1933,7 @@
       "category": "São Paulo",
       "slug": "top-mix-tv-filmes-gospel",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "921": {
@@ -1944,7 +1944,7 @@
       "category": "Paraná",
       "slug": "foz-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "920": {
@@ -1955,7 +1955,7 @@
       "category": "Santa Catarina",
       "slug": "canal-bem-melhor",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "919": {
@@ -1966,7 +1966,7 @@
       "category": "São Paulo",
       "slug": "tv-camara-lins",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "918": {
@@ -1977,7 +1977,7 @@
       "category": "São Paulo",
       "slug": "top-mix-tv-canal-sertanejo",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "917": {
@@ -1988,7 +1988,7 @@
       "category": "São Paulo",
       "slug": "tv-noticias-agricolas",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "915": {
@@ -1999,7 +1999,7 @@
       "category": "São Paulo",
       "slug": "top-mix-tv-canal-4-filmes",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "914": {
@@ -2010,7 +2010,7 @@
       "category": "São Paulo",
       "slug": "top-mix-tv-canal-3-gospel",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "912": {
@@ -2021,7 +2021,7 @@
       "category": "Mato Grosso",
       "slug": "sbt-nova-mutum",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "909": {
@@ -2032,7 +2032,7 @@
       "category": "Rio Grande do Sul",
       "slug": "tve-rs",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "908": {
@@ -2043,7 +2043,7 @@
       "category": "São Paulo",
       "slug": "tv-gazin",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "906": {
@@ -2054,7 +2054,7 @@
       "category": "Ceará",
       "slug": "tv-metropole-guaiuba",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "902": {
@@ -2065,7 +2065,7 @@
       "category": "São Paulo",
       "slug": "tvcom",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "900": {
@@ -2076,7 +2076,7 @@
       "category": "São Paulo",
       "slug": "tv-omindare",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "899": {
@@ -2087,7 +2087,7 @@
       "category": "Mato Grosso do Sul",
       "slug": "playtv-horse",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "897": {
@@ -2098,7 +2098,7 @@
       "category": "Rio de Janeiro",
       "slug": "bem-mais-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "893": {
@@ -2109,7 +2109,7 @@
       "category": "Rio Grande do Norte",
       "slug": "tv-grande-natal",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "889": {
@@ -2120,7 +2120,7 @@
       "category": "São Paulo",
       "slug": "top-mix-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "888": {
@@ -2131,7 +2131,7 @@
       "category": "São Paulo",
       "slug": "top-mix-tv-canal-pop-retro",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "885": {
@@ -2142,7 +2142,7 @@
       "category": "São Paulo",
       "slug": "tv-paradise",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "884": {
@@ -2153,7 +2153,7 @@
       "category": "Alagoas",
       "slug": "reviva-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "883": {
@@ -2164,7 +2164,7 @@
       "category": "Rio de Janeiro",
       "slug": "lamore-rock-show-webtv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "882": {
@@ -2175,7 +2175,7 @@
       "category": "Tocantins",
       "slug": "wording-de-televisao",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "881": {
@@ -2186,7 +2186,7 @@
       "category": "Rio de Janeiro",
       "slug": "bstv-online",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "879": {
@@ -2197,7 +2197,7 @@
       "category": "Espírito Santo",
       "slug": "tela-brasil-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "877": {
@@ -2208,7 +2208,7 @@
       "category": "Minas Gerais",
       "slug": "tv-life-america",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "876": {
@@ -2219,7 +2219,7 @@
       "category": "Paraíba",
       "slug": "cariri-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "875": {
@@ -2230,7 +2230,7 @@
       "category": "São Paulo",
       "slug": "rede-blitz-so-musica-de-qualidade",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "873": {
@@ -2241,7 +2241,7 @@
       "category": "São Paulo",
       "slug": "tv-brasil-internacional",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "872": {
@@ -2252,7 +2252,7 @@
       "category": "Tocantins",
       "slug": "tvc-tocantins",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "871": {
@@ -2263,7 +2263,7 @@
       "category": "Distrito Federal",
       "slug": "tv-com-df",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "870": {
@@ -2274,7 +2274,7 @@
       "category": "Paraíba",
       "slug": "creative-tv-brasil",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "868": {
@@ -2285,7 +2285,7 @@
       "category": "São Paulo",
       "slug": "tv-channel-network",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "866": {
@@ -2296,7 +2296,7 @@
       "category": "Rio Grande do Sul",
       "slug": "rs-play",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "865": {
@@ -2307,7 +2307,7 @@
       "category": "Santa Catarina",
       "slug": "tv-planalto-norte",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "864": {
@@ -2318,7 +2318,7 @@
       "category": "Amazonas",
       "slug": "bdc-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "863": {
@@ -2329,7 +2329,7 @@
       "category": "Rio Grande do Sul",
       "slug": "tv-serrana",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "862": {
@@ -2340,7 +2340,7 @@
       "category": "Rio Grande do Sul",
       "slug": "tv-historia",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "861": {
@@ -2351,7 +2351,7 @@
       "category": "Rio Grande do Sul",
       "slug": "tv-mon-hd",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "860": {
@@ -2362,7 +2362,7 @@
       "category": "Internacional",
       "slug": "series-classic",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "859": {
@@ -2373,7 +2373,7 @@
       "category": "Nacional",
       "slug": "tv-100-caipira",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "858": {
@@ -2384,7 +2384,7 @@
       "category": "Kids",
       "slug": "kanuca-tv-brasil",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "857": {
@@ -2395,7 +2395,7 @@
       "category": "São Paulo",
       "slug": "lucas-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "856": {
@@ -2406,7 +2406,7 @@
       "category": "Paraná",
       "slug": "viva-vida",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "855": {
@@ -2417,7 +2417,7 @@
       "category": "Rio Grande do Sul",
       "slug": "tv-cidade-10",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "854": {
@@ -2428,7 +2428,7 @@
       "category": "Minas Gerais",
       "slug": "nery-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "852": {
@@ -2439,7 +2439,7 @@
       "category": "Rio de Janeiro",
       "slug": "tv-brasil-angola",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "846": {
@@ -2450,7 +2450,7 @@
       "category": "São Paulo",
       "slug": "polidoro-tv-sao-paulo",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "845": {
@@ -2461,7 +2461,7 @@
       "category": "São Paulo",
       "slug": "tv-mais-brasil",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "844": {
@@ -2472,7 +2472,7 @@
       "category": "Ceará",
       "slug": "tv-metropole-sobral-461",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "841": {
@@ -2483,7 +2483,7 @@
       "category": "Ceará",
       "slug": "quixeramobim-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "840": {
@@ -2494,7 +2494,7 @@
       "category": "Ceará",
       "slug": "tv-manancial",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "838": {
@@ -2505,7 +2505,7 @@
       "category": "São Paulo",
       "slug": "tv-explosaofm-musical",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "837": {
@@ -2516,7 +2516,7 @@
       "category": "São Paulo",
       "slug": "tv-mira-fm",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "835": {
@@ -2527,7 +2527,7 @@
       "category": "Paraná",
       "slug": "tv-conexao",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "833": {
@@ -2538,7 +2538,7 @@
       "category": "Minas Gerais",
       "slug": "tv-banqueta",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "825": {
@@ -2549,7 +2549,7 @@
       "category": "São Paulo",
       "slug": "tv-com-brasil",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "822": {
@@ -2560,7 +2560,7 @@
       "category": "Rio Grande do Norte",
       "slug": "tv-grande-natal-hdtv-brasil",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "821": {
@@ -2571,7 +2571,7 @@
       "category": "São Paulo",
       "slug": "web-tv-cr",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "820": {
@@ -2582,7 +2582,7 @@
       "category": "Kids",
       "slug": "f-kids-network",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "819": {
@@ -2593,7 +2593,7 @@
       "category": "Paraíba",
       "slug": "farol-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "818": {
@@ -2604,7 +2604,7 @@
       "category": "Santa Catarina",
       "slug": "tvbc",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "816": {
@@ -2615,7 +2615,7 @@
       "category": "Mato Grosso",
       "slug": "tv-conquista",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "815": {
@@ -2626,7 +2626,7 @@
       "category": "São Paulo",
       "slug": "tvin",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "812": {
@@ -2637,7 +2637,7 @@
       "category": "São Paulo",
       "slug": "tv-explosao",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "803": {
@@ -2648,7 +2648,7 @@
       "category": "Ceará",
       "slug": "tv-cariris",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "802": {
@@ -2659,7 +2659,7 @@
       "category": "Bahia",
       "slug": "tv-cidade-bahia",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "801": {
@@ -2670,7 +2670,7 @@
       "category": "São Paulo",
       "slug": "cnu",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "800": {
@@ -2681,7 +2681,7 @@
       "category": "Rio Grande do Sul",
       "slug": "tramandai-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "794": {
@@ -2692,7 +2692,7 @@
       "category": "Rio Grande do Sul",
       "slug": "ijui-play",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "793": {
@@ -2703,7 +2703,7 @@
       "category": "São Paulo",
       "slug": "rede-istv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "791": {
@@ -2714,7 +2714,7 @@
       "category": "Tocantins",
       "slug": "tv-pompeia",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "790": {
@@ -2725,7 +2725,7 @@
       "category": "Bahia",
       "slug": "01-tv-itapetinga",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "789": {
@@ -2736,7 +2736,7 @@
       "category": "Rio de Janeiro",
       "slug": "01-tv-itapetinga-rio",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "788": {
@@ -2747,7 +2747,7 @@
       "category": "São Paulo",
       "slug": "01-tv-itapetinga-sp",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "787": {
@@ -2758,7 +2758,7 @@
       "category": "Amazonas",
       "slug": "tv-explosaofm-filial",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "786": {
@@ -2769,7 +2769,7 @@
       "category": "São Paulo",
       "slug": "tv-explosao-fm",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "785": {
@@ -2780,7 +2780,7 @@
       "category": "Alagoas",
       "slug": "tv-explosaofm-series",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "779": {
@@ -2791,7 +2791,7 @@
       "category": "São Paulo",
       "slug": "tv-difusao",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "776": {
@@ -2802,7 +2802,7 @@
       "category": "São Paulo",
       "slug": "tv-clube-rede-clube-de-televisao",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "775": {
@@ -2813,7 +2813,7 @@
       "category": "Pará",
       "slug": "clouding-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "774": {
@@ -2824,7 +2824,7 @@
       "category": "Minas Gerais",
       "slug": "tv-itapetinga-mg",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "773": {
@@ -2835,7 +2835,7 @@
       "category": "Pará",
       "slug": "tv-metropolitana-belem",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "772": {
@@ -2846,7 +2846,7 @@
       "category": "Minas Gerais",
       "slug": "rede-ultra-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "771": {
@@ -2857,7 +2857,7 @@
       "category": "Distrito Federal",
       "slug": "ministerio-infantil-tv-mitv-kids",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "770": {
@@ -2868,7 +2868,7 @@
       "category": "São Paulo",
       "slug": "tv-da-pesca",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "769": {
@@ -2879,7 +2879,7 @@
       "category": "São Paulo",
       "slug": "tv-cidade-aracatuba",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "768": {
@@ -2890,7 +2890,7 @@
       "category": "São Paulo",
       "slug": "alpha-channel",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "767": {
@@ -2901,7 +2901,7 @@
       "category": "Rio Grande do Sul",
       "slug": "tv-mar-rio-grande",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "766": {
@@ -2912,7 +2912,7 @@
       "category": "São Paulo",
       "slug": "yeeaah",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "765": {
@@ -2923,7 +2923,7 @@
       "category": "Rio Grande do Sul",
       "slug": "tv-praia",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "764": {
@@ -2933,7 +2933,7 @@
       "logoUrl": "https://s3minio.webativa.com.br/redeitv/tv-diversidade.png",
       "category": "Rio de Janeiro",
       "slug": "tv-diversidade",
-      "fail_count": 4,
+      "fail_count": 5,
       "last_seen": "2026-12-03T14:00:55.343167+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
@@ -2945,7 +2945,7 @@
       "category": "São Paulo",
       "slug": "canal-start",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "761": {
@@ -2956,7 +2956,7 @@
       "category": "Ceará",
       "slug": "tv-olho-dagua",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "758": {
@@ -2967,7 +2967,7 @@
       "category": "Rio Grande do Sul",
       "slug": "masper-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "757": {
@@ -2978,7 +2978,7 @@
       "category": "Paraná",
       "slug": "tv-ci",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "756": {
@@ -2989,7 +2989,7 @@
       "category": "Maranhão",
       "slug": "casa-gamela",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "755": {
@@ -3000,7 +3000,7 @@
       "category": "Pernambuco",
       "slug": "tv-imjc",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "754": {
@@ -3011,7 +3011,7 @@
       "category": "Minas Gerais",
       "slug": "tv-3-fronteiras",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "753": {
@@ -3022,7 +3022,7 @@
       "category": "Rio Grande do Sul",
       "slug": "radio-e-tv-livre-brasil",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "751": {
@@ -3033,7 +3033,7 @@
       "category": "Paraíba",
       "slug": "tv-nova-juarez-canal-2",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "749": {
@@ -3044,7 +3044,7 @@
       "category": "Rio Grande do Sul",
       "slug": "clube-web-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "748": {
@@ -3055,7 +3055,7 @@
       "category": "Paraíba",
       "slug": "tvnovajuarez",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "744": {
@@ -3066,7 +3066,7 @@
       "category": "Rio Grande do Sul",
       "slug": "adesso-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "743": {
@@ -3077,7 +3077,7 @@
       "category": "Rio Grande do Sul",
       "slug": "tv-alianca",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "742": {
@@ -3088,7 +3088,7 @@
       "category": "São Paulo",
       "slug": "astral-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "737": {
@@ -3099,7 +3099,7 @@
       "category": "Pernambuco",
       "slug": "uno-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "736": {
@@ -3110,7 +3110,7 @@
       "category": "São Paulo",
       "slug": "bttv-brazilian-times-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "735": {
@@ -3121,7 +3121,7 @@
       "category": "São Paulo",
       "slug": "igreja-mundial",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "734": {
@@ -3132,7 +3132,7 @@
       "category": "São Paulo",
       "slug": "uma-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "733": {
@@ -3143,7 +3143,7 @@
       "category": "Rio Grande do Sul",
       "slug": "tv-metropolitana",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "731": {
@@ -3154,7 +3154,7 @@
       "category": "São Paulo",
       "slug": "awtv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "730": {
@@ -3165,7 +3165,7 @@
       "category": "São Paulo",
       "slug": "tv-max-90",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "729": {
@@ -3176,7 +3176,7 @@
       "category": "Bahia",
       "slug": "40-gtv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "728": {
@@ -3187,7 +3187,7 @@
       "category": "Rio de Janeiro",
       "slug": "ja-viu-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "727": {
@@ -3198,7 +3198,7 @@
       "category": "São Paulo",
       "slug": "rede-sta",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "723": {
@@ -3209,7 +3209,7 @@
       "category": "Espírito Santo",
       "slug": "tv-itapetinga-es",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "719": {
@@ -3220,7 +3220,7 @@
       "category": "São Paulo",
       "slug": "mega-one-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "717": {
@@ -3231,7 +3231,7 @@
       "category": "São Paulo",
       "slug": "tv-cesp",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-27T13:46:36.467815+00:00"
     },
     "1195": {
@@ -3242,7 +3242,7 @@
       "category": "São Paulo",
       "slug": "record-news",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-28T00:46:52.399516+00:00"
     },
     "992": {
@@ -3253,7 +3253,7 @@
       "category": "Espírito Santo",
       "slug": "sim-tv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-28T00:46:52.399516+00:00"
     },
     "953": {
@@ -3264,7 +3264,7 @@
       "category": "Rio de Janeiro",
       "slug": "nova-tvi-petropolis",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-28T00:46:52.399516+00:00"
     },
     "1000": {
@@ -3274,7 +3274,7 @@
       "logoUrl": "https://redeitv.online/roku/imgcanais/tv-tbo.jpg?alt=media&token=e5b667f1-9f59-4024-adda-3fce4f106a8a",
       "category": "Mato Grosso",
       "slug": "tbo",
-      "fail_count": 1,
+      "fail_count": 2,
       "last_seen": "2026-12-05T04:57:10.371305+00:00",
       "first_seen": "2026-11-28T14:40:21.425538+00:00"
     },
@@ -3286,7 +3286,7 @@
       "category": "Goiás",
       "slug": "vgstv",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-11-29T23:26:06.894623+00:00"
     },
     "1284": {
@@ -3297,7 +3297,7 @@
       "category": "Ceará",
       "slug": "o-sertao-e-noticia",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-12-03T14:00:55.343167+00:00"
     },
     "928": {
@@ -3307,7 +3307,7 @@
       "logoUrl": "https://s3minio.webativa.com.br/redeitv/tv-guara-redetv.png",
       "category": "Maranhão",
       "slug": "tv-guara-redetv",
-      "fail_count": 4,
+      "fail_count": 5,
       "last_seen": "2026-12-03T14:00:55.343167+00:00",
       "first_seen": "2026-12-03T14:00:55.343167+00:00"
     },
@@ -3319,7 +3319,7 @@
       "category": "Rio de Janeiro",
       "slug": "tv-mega-brasil",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-12-03T14:00:55.343167+00:00"
     },
     "1265": {
@@ -3330,11 +3330,11 @@
       "category": "Paraíba",
       "slug": "tv-tribuna10",
       "fail_count": 0,
-      "last_seen": "2026-12-05T14:49:59.248052+00:00",
+      "last_seen": "2026-12-05T23:33:47.546389+00:00",
       "first_seen": "2026-12-04T19:59:37.845534+00:00"
     }
   },
-  "last_update": "2026-12-05T14:49:59.248052+00:00",
+  "last_update": "2026-12-05T23:33:47.546389+00:00",
   "version": 1,
   "total_active": 294,
   "total_in_playlist": 303
