@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="RedeiTV Playlist" group-title="Info",Atualizado em 2026-12-14 02:48 UTC | 300 canais
+#EXTINF:-1 tvg-name="RedeiTV Playlist" group-title="Info",Atualizado em 2026-12-14 23:44 UTC | 299 canais
 https://canais.redeitv.com.br/
 #EXTINF:-1 tvg-id="01-tv-itapetinga-sp" tvg-name="01 TV Itapetinga SP" tvg-logo="https://s3minio.webativa.com.br/redeitv/01-tv-itapetinga-sp.png" group-title="São Paulo",01 TV Itapetinga SP
 https://Stmv1.samcast.com.br/eroaldo15634/eroaldo15634/playlist.m3u8
@@ -381,8 +381,6 @@ https://video08.logicahost.com.br/tvcariris/tvcariris/playlist.m3u8
 https://stmv4.voxtvhd.com.br/tvgalinhachoca/tvgalinhachoca/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-latinasat-ceara" tvg-name="TV LatinaSat Ceará" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/iJZEjgoFzEFpeDfGdeVZZ0ppk5wf5nvH.png" group-title="Ceará",TV LatinaSat Ceará
 https://www.latinasat.com.br/hls/live/stream/index.m3u8
-#EXTINF:-1 tvg-id="tv-manancial" tvg-name="TV Manancial" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-manancial.png" group-title="Ceará",TV Manancial
-https://srv4.zcast.com.br/flavio8792/flavio8792/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-metropole-guaiuba" tvg-name="Tv metropole guaiuba" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-metropole-guaiuba.png" group-title="Ceará",Tv metropole guaiuba
 https://stmv3.webtvninjas.com.br/tvguaiuba/tvguaiuba/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-metropole-sobral-461" tvg-name="Tv metropole Sobral 46.1" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-metrople-sobral-461.png" group-title="Ceará",Tv metropole Sobral 46.1
