@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="RedeiTV Playlist" group-title="Info",Atualizado em 2026-12-13 07:09 UTC | 299 canais
+#EXTINF:-1 tvg-name="RedeiTV Playlist" group-title="Info",Atualizado em 2026-12-14 02:48 UTC | 300 canais
 https://canais.redeitv.com.br/
 #EXTINF:-1 tvg-id="01-tv-itapetinga-sp" tvg-name="01 TV Itapetinga SP" tvg-logo="https://s3minio.webativa.com.br/redeitv/01-tv-itapetinga-sp.png" group-title="São Paulo",01 TV Itapetinga SP
 https://Stmv1.samcast.com.br/eroaldo15634/eroaldo15634/playlist.m3u8
@@ -339,6 +339,8 @@ https://video10.logicahost.com.br/tvmon/tvmon/playlist.m3u8
 https://video08.logicahost.com.br/tvpraia/tvpraia/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-serrana" tvg-name="TV Serrana" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-serrana.png" group-title="Rio Grande do Sul",TV Serrana
 https://video10.logicahost.com.br/tvserrana/tvserrana/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-tropical-record" tvg-name="TV TROPICAL RECORD" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/1450/2024/04/TV-TROPICAL-800x450-1.png" group-title="Rio Grande do Sul",TV TROPICAL RECORD
+https://video07.logicahost.com.br/portaldatropical/portaldatropical/chunklist_w1310062622.m3u8
 #EXTINF:-1 tvg-id="tve-rs" tvg-name="TVE RS" tvg-logo="https://s3minio.webativa.com.br/redeitv/tve-rs.png" group-title="Rio Grande do Sul",TVE RS
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-id="xtreme-tv" tvg-name="xtreme tv" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/4fBRhZqsY2xnks_HKP1IxNuSVVHN9bgz.png" group-title="Rio Grande do Sul",xtreme tv
