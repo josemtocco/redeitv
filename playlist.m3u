@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="RedeiTV Playlist" group-title="Info",Atualizado em 2026-12-17 11:59 UTC | 297 canais
+#EXTINF:-1 tvg-name="RedeiTV Playlist" group-title="Info",Atualizado em 2026-12-17 17:43 UTC | 296 canais
 https://canais.redeitv.com.br/
 #EXTINF:-1 tvg-id="01-tv-itapetinga-sp" tvg-name="01 TV Itapetinga SP" tvg-logo="https://s3minio.webativa.com.br/redeitv/01-tv-itapetinga-sp.png" group-title="São Paulo",01 TV Itapetinga SP
 https://Stmv1.samcast.com.br/eroaldo15634/eroaldo15634/playlist.m3u8
@@ -345,8 +345,6 @@ https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8
 https://Stmv1.samcast.com.br/eroaldo15634/eroaldo15634/playlist.m3u8
 #EXTINF:-1 tvg-id="40-gtv" tvg-name="40gtv" tvg-logo="https://s3minio.webativa.com.br/redeitv/40gtv.png" group-title="Bahia",40gtv
 https://40gtv-aovivo.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="tv-cidade-bahia" tvg-name="Tv Cidade Bahia" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-cidade-bahia.png" group-title="Bahia",Tv Cidade Bahia
-https://cdn.live.br1.jmvstream.com/webtv/ifulrbjz/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-feira-de-santana-ao-vivo" tvg-name="TV Feira de Santana Ao Vivo" tvg-logo="https://redeitv.online/roku/imgcanais/feira-de-santana.jpg?alt=media&token=1c8ff367-e1bf-47a7-8b1e-b32a292b3ba7" group-title="Bahia",TV Feira de Santana Ao Vivo
 https://56b50ada2d659.streamlock.net/RadioBirikinaTV/livestream/chunklist_w174675839.m3u8?fluxustv.m3u8
 #EXTINF:-1 tvg-id="tv-jsid" tvg-name="Tv J.SID" tvg-logo="https://redeitv.com.br/wp-content/uploads/2023/05/novo16.jpg" group-title="Bahia",Tv J.SID
