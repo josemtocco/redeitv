@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="RedeiTV Playlist" group-title="Info",Atualizado em 2026-12-25 03:41 UTC | 307 canais
+#EXTINF:-1 tvg-name="RedeiTV Playlist" group-title="Info",Atualizado em 2026-12-25 12:45 UTC | 306 canais
 https://canais.redeitv.com.br/
 #EXTINF:-1 tvg-id="01-tv-itapetinga-sp" tvg-name="01 TV Itapetinga SP" tvg-logo="https://s3minio.webativa.com.br/redeitv/01-tv-itapetinga-sp.png" group-title="São Paulo",01 TV Itapetinga SP
 https://Stmv1.samcast.com.br/eroaldo15634/eroaldo15634/playlist.m3u8
@@ -113,8 +113,6 @@ https://video03.logicahost.com.br/topmixtv/topmixtv/playlist.m3u8
 https://tv.rbti.tv.br/rbti4/index.m3u8
 #EXTINF:-1 tvg-id="tv-a-critica" tvg-name="TV A Crítica" group-title="São Paulo",TV A Crítica
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-agora-litoral-norte" tvg-name="TV Agora Litoral Norte" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/XyN2tH2bPlaagi823ocrlQMhFZV7o6Of.jpg" group-title="São Paulo",TV Agora Litoral Norte
-https://video01.brascast.com/65d32fee/65d32fee/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-agora-litoral-norte" tvg-name="TV Agora Litoral Norte" group-title="São Paulo",TV Agora Litoral Norte
 https://video01.brascast.com/65d32fee/65d32fee/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-alpha" tvg-name="TV Alpha" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-alpha.png" group-title="São Paulo",TV Alpha
