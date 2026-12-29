@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="RedeiTV Playlist" group-title="Info",Atualizado em 2026-12-29 01:20 UTC | 307 canais
+#EXTINF:-1 tvg-name="RedeiTV Playlist" group-title="Info",Atualizado em 2026-12-29 14:07 UTC | 317 canais
 https://canais.redeitv.com.br/
 #EXTINF:-1 tvg-id="01-tv-itapetinga-sp" tvg-name="01 TV Itapetinga SP" tvg-logo="https://s3minio.webativa.com.br/redeitv/01-tv-itapetinga-sp.png" group-title="São Paulo",01 TV Itapetinga SP
 https://Stmv1.samcast.com.br/eroaldo15634/eroaldo15634/playlist.m3u8
@@ -81,10 +81,14 @@ https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/chunklist.m3u8
 https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-qdm-de-televisao" tvg-name="Rede QDM de Televisão" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/145/2023/08/IMG-20230328-WA0040-e1692190261211.jpg" group-title="São Paulo",Rede QDM de Televisão
 https://stmv1.transmissaodigital.com/redeqdm/redeqdm/playlist.m3u8
+#EXTINF:-1 tvg-id="rede-sbc" tvg-name="REDE SBC" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/U_cNY1_lCRm5HS4QjFtCusiB1dA8XkoP.jpg" group-title="São Paulo",REDE SBC
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-sptv" tvg-name="REDE SPTV" tvg-logo="https://redeitv.com.br/wp-content/uploads/2024/02/rede-sptv.jpg" group-title="São Paulo",REDE SPTV
 https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-sta" tvg-name="Rede STA" tvg-logo="https://s3minio.webativa.com.br/redeitv/rede-sta.png" group-title="São Paulo",Rede STA
 https://player.twitch.tv/?channel=prismaTVofc&parent=playlist.m3u8
+#EXTINF:-1 tvg-id="rede-unique-tv" tvg-name="Rede Unique TV" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/ZzURW3FwefId5-cFq9zMEUghZzmUYxyq.png" group-title="São Paulo",Rede Unique TV
+https://pop.uniquetv.com.br/hls/uniquetv.m3u8
 #EXTINF:-1 tvg-id="rede-utv-brasil" tvg-name="REDE UTV BRASIL" tvg-logo="https://redeitv.com.br/wp-content/uploads/2023/05/m.png" group-title="São Paulo",REDE UTV BRASIL
 https://utvitv.acessaradios.com.br/utvitv/utvitv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ribeirao-web-news" tvg-name="Ribeirão Web News" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/LDdym-VEittal_aQ2LS-nwM44d-ul0FB.jpg" group-title="São Paulo",Ribeirão Web News
@@ -213,6 +217,8 @@ https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
 https://umatv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="unife-cristao" tvg-name="Unifé Cristão" tvg-logo="https://s3minio.webativa.com.br/redeitv/unife-cristao.png" group-title="São Paulo",Unifé Cristão
 https://iframe.dacast.com/live/24b61c472d976075ed46ad1eb530e6ae/fdc85437d7631afb59fe3767dcc464dd
+#EXTINF:-1 tvg-id="viajando-pelo-brasil-tv" tvg-name="Viajando pelo Brasil TV" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/BXP4hgRq1F_2HsXyWj7N0jknQzwGxb84.png" group-title="São Paulo",Viajando pelo Brasil TV
+https://pop.uniquetv.com.br/hls/viajandopelobrasiltv.m3u8
 #EXTINF:-1 tvg-id="vicapro-tv" tvg-name="Vicapró Tv" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/ntXF2n6qqICdKD4gvV-MAAl7XqSFCBSF.jpeg" group-title="São Paulo",Vicapró Tv
 https://stmv2.srvif.com/vicaprotv/vicaprotv/playlist.m3u8
 #EXTINF:-1 tvg-id="vox-tv" tvg-name="VoxTV" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/1117/2024/03/BANNER-VOXTV-APP-ITV-1.png" group-title="São Paulo",VoxTV
@@ -241,6 +247,8 @@ https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
 https://stmv8.samcast.com.br/novatvi2098/novatvi2098/playlist.m3u8
 #EXTINF:-1 tvg-id="otaku-sign-tv" tvg-name="Otaku Sign TV" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/1869/2024/05/Otaku-Sign-TV-5.png" group-title="Rio de Janeiro",Otaku Sign TV
 https://stmv1.srvif.com/anime/anime/playlist.m3u8
+#EXTINF:-1 tvg-id="radiotv-cruzeiro-do-brasil-tcb-rio" tvg-name="Rádio-TV Cruzeiro do Brasil (TCB Rio)" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/ziyA5duKU7F736MVBYhTPfrA-9AsSrWg.png" group-title="Rio de Janeiro",Rádio-TV Cruzeiro do Brasil (TCB Rio)
+https://painel.redetcb.com.br/hls/480c25f679/index.m3u8
 #EXTINF:-1 tvg-id="tv-adorando-jesus" tvg-name="Tv Adorando Jesus" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/1869/2024/05/Tv-Adorando-Jesus-4.png" group-title="Rio de Janeiro",Tv Adorando Jesus
 https://stmv1.srvif.com/tvadorando/tvadorando/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-brasil-angola" tvg-name="TV Brasil Angola" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-brasil-angola.png" group-title="Rio de Janeiro",TV Brasil Angola
@@ -319,6 +327,8 @@ https://srv1.zcast.com.br/scctv/scctv/playlist.m3u8
 https://stmv2.samcast.com.br/canalsummittv/canalsummittv/playlist.m3u8
 #EXTINF:-1 tvg-id="tramandai-tv" tvg-name="Tramandaí TV" tvg-logo="https://s3minio.webativa.com.br/redeitv/tramandai-tv.png" group-title="Rio Grande do Sul",Tramandaí TV
 https://stmv2.srvif.com/redacaotrinoo/redacaotrinoo/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-acaua-tropical" tvg-name="TV Acauã Tropical" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/6H2CY4IHmAxi2QBSQNgPjHdur6fVtLri.png" group-title="Rio Grande do Sul",TV Acauã Tropical
+https://v01.taaqui.org/acauatropical/acauatropical/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-alianca" tvg-name="TV Aliança" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-alianca.png" group-title="Rio Grande do Sul",TV Aliança
 https://video08.logicahost.com.br/alianca/alianca/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-car-multimarcas" tvg-name="TV CAR Multimarcas" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/xV721lcXZANpD1z-K2XCKXv-ZjYAOTg0.png" group-title="Rio Grande do Sul",TV CAR Multimarcas
@@ -359,6 +369,8 @@ https://video05.logicahost.com.br/tvjsid/tvjsid/playlist.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-reconcavo" tvg-name="TV Recôncavo" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/1188/2024/03/logo-i-TV.png" group-title="Bahia",TV Recôncavo
 https://video04.logicahost.com.br/tvreconcavo/tvreconcavo/playlist.m3u8
+#EXTINF:-1 tvg-id="web-radio-lairton-teclas" tvg-name="Web Rádio Lairton Teclas" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/SM748jjXGRQis1Pk6Vdi625z6nu0xiIA.jpeg" group-title="Bahia",Web Rádio Lairton Teclas
+https://183.giatvcdn.com/ssh101/ssh101/ltrecords/chunks.m3u8
 #EXTINF:-1 tvg-id="bntv-tvpossi" tvg-name="BNTV TVPOSSI" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/KeyKvIpXZ99bqBOlKm8QgJpqUEM0kPSG.jpeg" group-title="Ceará",BNTV TVPOSSI
 https://stmv.webtvninjas.com.br/bmtv/bmtv/playlist.m3u8
 #EXTINF:-1 tvg-id="cbtv-play" tvg-name="CBTV PLAY" tvg-logo="https://redeitv.com.br/wp-content/uploads/jet-engine-forms/1896/2024/06/Design-sem-nome_20240604_143646_0000-1.png" group-title="Ceará",CBTV PLAY
@@ -401,6 +413,8 @@ https://video08.logicahost.com.br/tvolhodagua/tvolhodagua/playlist.m3u8
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-possi-16" tvg-name="TV POSSI 16" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/jAJK5tRgrhGg9LJPQLAvWsj8b3mukuv-.jpeg" group-title="Ceará",TV POSSI 16
 https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
+#EXTINF:-1 tvg-id="glntv" tvg-name="GLNTV" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/yNcAn-QsKJ08gpNQjn75u5Jjlzcw-cAJ.png" group-title="Pernambuco",GLNTV
+https://stmv2.srvsh.com.br/gerson8874/gerson8874/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-caruaru" tvg-name="TV Caruaru" tvg-logo="https://redeitv.online/roku/imgcanais/caruaru-tv.jpg?alt=media&token=4bc13b02-80ac-4286-94a4-d70ab0ba1ea3" group-title="Pernambuco",TV Caruaru
 https://56b50ada2d659.streamlock.net/RadioBirikinaTV/livestream/playlist.m3u8?fluxustv.m3u8
 #EXTINF:-1 tvg-id="tv-imjc" tvg-name="TV IMJC" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/uH_XI_0TZ-KvHKaP48_1UkSmU5t8Tctu.png" group-title="Pernambuco",TV IMJC
@@ -421,6 +435,8 @@ https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
 https://video01.logicahost.com.br/brasilhits/brasilhits/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-conexao" tvg-name="TV Conexão" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/yAnwUYNBJxHpT5klaLqKDz8lRKU9qVSZ.png" group-title="Paraná",TV Conexão
 https://pop.uniquetv.com.br/hls/conexaotv.m3u8
+#EXTINF:-1 tvg-id="tv-o-reporter" tvg-name="TV O Reporter" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/fKg3wqcKyOvvqG7t0zyrDpVjjrpms0PN.webp" group-title="Paraná",TV O Reporter
+https://pop.uniquetv.com.br/hls/tvoreporter.m3u8
 #EXTINF:-1 tvg-id="tv-parana-turismo" tvg-name="TV Paraná Turismo" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-parana-turismo.png" group-title="Paraná",TV Paraná Turismo
 http://200.189.113.201/hls/tve.m3u8
 #EXTINF:-1 tvg-id="tv-ci" tvg-name="TVCi" tvg-logo="https://s3minio.webativa.com.br/redeitv/tvci.png" group-title="Paraná",TVCi
@@ -495,6 +511,8 @@ https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-adorador-gospel" tvg-name="Tv Adorador Gospel" tvg-logo="https://redeitv.online/roku/imgcanais/tv-adorador-gospel.jpg?alt=media&token=fdf0f1fd-f5bc-4077-b8f8-a9c8490f57eb" group-title="Amazonas",Tv Adorador Gospel
 https://stmv1.voxtvhd.com.br/tvadoradorgospel/tvadoradorgospel/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-classicos-do-cinema" tvg-name="Tv Clássicos do Cinema" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/qrq83ZFdI9Tb1zx8XYv_pOF_AbRIF25y.png" group-title="Amazonas",Tv Clássicos do Cinema
+https://srv3.zcast.com.br/classicosdocinema/classicosdocinema/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-explosaofm-filial" tvg-name="TV EXPLOSÃOFM FILIAL" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-explosaofm-filial.png" group-title="Amazonas",TV EXPLOSÃOFM FILIAL
 https://stmv1.liveplushd.com.br/tvexplosaofm/tvexplosaofm/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-itapetinga-amazonia" tvg-name="TV Itapetinga amazônia" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/7M7kqA3uH6EvXUfH6QOwmvG7SssutBuL.png" group-title="Amazonas",TV Itapetinga amazônia
@@ -567,6 +585,8 @@ https://stmv.jnbhost.com.br/rbsattv/rbsattv/playlist.m3u8
 https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-diario-do-sertao" tvg-name="TV Diário Do Sertão" tvg-logo="https://i.ibb.co/cTCtLMj/021.jpg" group-title="Paraíba",TV Diário Do Sertão
 https://5ffab78b24f94.streamlock.net/pdsertaotv/pdsertaotv/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-itabaiana" tvg-name="TV ITABAIANA" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-itabaiana.png" group-title="Paraíba",TV ITABAIANA
+https://183.giatvcdn.com/ssh101/ssh101/tvitabaiana2/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-nova-juarez-canal-2" tvg-name="Tv nova juarez  canal 2" tvg-logo="https://s3minio.webativa.com.br/redeitv/nanal-2-tv-nova-juarez.png" group-title="Paraíba",Tv nova juarez  canal 2
 https://stmv2.webtvninjas.com.br/tvnovajuarez/tvnovajuarez/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-tribuna10" tvg-name="TV TRIBUNA10" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/1XFpxabqi1P4tMVGTAcGDTMWfE6Gx02J.png" group-title="Paraíba",TV TRIBUNA10
