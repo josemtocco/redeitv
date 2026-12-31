@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="RedeiTV Playlist" group-title="Info",Atualizado em 2026-12-31 13:36 UTC | 315 canais
+#EXTINF:-1 tvg-name="RedeiTV Playlist" group-title="Info",Atualizado em 2026-12-31 22:54 UTC | 314 canais
 https://canais.redeitv.com.br/
 #EXTINF:-1 tvg-id="01-tv-itapetinga-sp" tvg-name="01 TV Itapetinga SP" tvg-logo="https://s3minio.webativa.com.br/redeitv/01-tv-itapetinga-sp.png" group-title="São Paulo",01 TV Itapetinga SP
 https://Stmv1.samcast.com.br/eroaldo15634/eroaldo15634/playlist.m3u8
@@ -545,8 +545,6 @@ https://stream.ecast.com.br/metropolitana/index.m3u8
 https://srv3.zcast.com.br/vidacaxias/vidacaxias/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-dunas" tvg-name="tv dunas" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/NUqBGaTrXW8VBvJHaku0MCglE0uXwpDW.png" group-title="Maranhão",tv dunas
 https://stmv2.samcast.com.br/wallace4828/wallace4828/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-guara-redetv" tvg-name="TV Guará - RedeTV!" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-guara-redetv.png" group-title="Maranhão",TV Guará - RedeTV!
-https://srv1.zcast.com.br/igo8807/igo8807/playlist.m3u8
 #EXTINF:-1 tvg-id="canal-agroplus" tvg-name="Canal Agroplus" group-title="Mato Grosso",Canal Agroplus
 https://agroplus.gerartv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="sbt-nova-mutum" tvg-name="SBT Nova Mutum" tvg-logo="https://s3minio.webativa.com.br/redeitv/sbt-nova-mutum.png" group-title="Mato Grosso",SBT Nova Mutum
