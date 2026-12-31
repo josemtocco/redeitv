@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="RedeiTV Playlist" group-title="Info",Atualizado em 2026-12-31 04:05 UTC | 316 canais
+#EXTINF:-1 tvg-name="RedeiTV Playlist" group-title="Info",Atualizado em 2026-12-31 13:36 UTC | 315 canais
 https://canais.redeitv.com.br/
 #EXTINF:-1 tvg-id="01-tv-itapetinga-sp" tvg-name="01 TV Itapetinga SP" tvg-logo="https://s3minio.webativa.com.br/redeitv/01-tv-itapetinga-sp.png" group-title="São Paulo",01 TV Itapetinga SP
 https://Stmv1.samcast.com.br/eroaldo15634/eroaldo15634/playlist.m3u8
@@ -599,8 +599,6 @@ https://www.youtube.com/live/FvKPA40VCOc?si=dfGq0kEXMU9I6Ox-
 https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-metropolitana-belem" tvg-name="TV METROPOLITANA - BELÉM" tvg-logo="https://s3minio.webativa.com.br/redeitv/tv-metropolitana-belem.png" group-title="Pará",TV METROPOLITANA - BELÉM
 https://video09.logicahost.com.br/tvmpara/tvmpara/chunklist_w1770665011.m3u8
-#EXTINF:-1 tvg-id="canal-n" tvg-name="Canal N" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/l6Al5EFbadQs1vdz8bGHoAbTGBH60UYu.png" group-title="Piauí",Canal N
-https://stmv.webtvninjas.com.br/canaln5188/canaln5188/playlist.m3u8
 #EXTINF:-1 tvg-id="ja-viu-tv-piaui" tvg-name="Já Viu TV - Piauí" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/nahIfTaGW6jn8eNFDwlsvCchaNcZZblp.png" group-title="Piauí",Já Viu TV - Piauí
 https://stmv5.samcast.com.br/val4355/val4355/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-livre-tv" tvg-name="REDE LIVRE TV" tvg-logo="https://s3minio.webativa.com.br/redeitv/logos/6walmKnR4twY_k5onflNzYX8qQTEsBup.png" group-title="Rio Grande do Norte",REDE LIVRE TV
